@@ -6,8 +6,8 @@
   "name":"obj_cam",
   "overriddenProperties":[],
   "parent":{
-    "name":"MultiType Filosofia",
-    "path":"MultiType Filosofia.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -32,5 +32,5 @@
     "path":"sprites/spr_cam/spr_cam.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

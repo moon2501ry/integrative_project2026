@@ -1,13 +1,15 @@
 {
   "$GMObject":"",
   "%Name":"obj_card",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_card",
   "overriddenProperties":[],
   "parent":{
-    "name":"MultiType Filosofia",
-    "path":"MultiType Filosofia.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

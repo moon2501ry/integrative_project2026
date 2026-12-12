@@ -9,8 +9,8 @@
   "name":"obj_soul",
   "overriddenProperties":[],
   "parent":{
-    "name":"MultiType Filosofia",
-    "path":"MultiType Filosofia.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_enemy1",
-    "path":"sprites/spr_enemy1/spr_enemy1.yy",
+    "name":"spr_soul_idle",
+    "path":"sprites/spr_soul_idle/spr_soul_idle.yy",
   },
   "spriteMaskId":null,
   "visible":true,

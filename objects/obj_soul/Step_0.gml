@@ -15,3 +15,10 @@ if distv > 8 or distv < -8{
 }else{
 	spdv = 0;
 };
+
+if spdh != 0 or spdv != 0{
+	sprite_index = spr_soul_walk;
+	image_xscale = (spdh != 0) ? sign(spdh) : image_xscale;
+}else{
+	sprite_index = spr_soul_idle;
+}

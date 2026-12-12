@@ -33,9 +33,11 @@ function movev_gravity(_instance,id_collision,_jump){
 	_instance.spdv = (variable_instance_exists(_instance,"spdv")) ? _instance.spdv : 0
 	_instance.grv = (variable_instance_exists(_instance,"grv")) ? _instance.grv : .5
 	_instance.spdv += grv;
+	_instance.in_jump = (!variable_instance_exists(_instance,"in_jump")) ? false : _instance.in_jump;
 	if _jump{
-		if global.k_up{
-		    _instance.spdv = -8
+		if global.k_up and (!_instance.in_jump){
+		    _instance.spdv = -8;
+			_instance.in_jump = true;
 		};
 	};
 	_instance.collision = id_collision
@@ -45,6 +47,9 @@ function movev_gravity(_instance,id_collision,_jump){
 		        y += sign(spdv);
 		    }
 		    spdv = 0;
+			_instance.in_jump = false;
+		}else{
+			_instance.in_jump = true;
 		};
 	}
 }
