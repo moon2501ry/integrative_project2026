@@ -46,7 +46,7 @@ function combat(deck){
 	
 	global.hand = (!variable_global_exists("hand")) ? [] : global.hand; // Mão
 	with other.instance_baralho{ // Ao clicar no baralho
-		if mouse_check_button_pressed(mb_left) and position_meeting(mouse_x,mouse_y,self) and (array_length(global.hand)<4){
+		if mouse_check_button_pressed(mb_left) and position_meeting(mouse_x,mouse_y,self) and (ds_stack_size(global.baralho)>=1){
 			show_debug_message("Baralho: "+string(global.baralho)) // Debug
 			var _card = ds_stack_pop(global.baralho);
 			var instance_card = instance_create_layer(0,320,"Battle",obj_card);
